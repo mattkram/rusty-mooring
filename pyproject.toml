@@ -21,7 +21,7 @@ dependencies = []
 
 [project.optional-dependencies]
 test = [
-    "pytest<9.0.3",
+    "pytest<9.2.1",
     "pytest-cov",
     "mypy==1.19.1",
     "nox==2025.11.12",
