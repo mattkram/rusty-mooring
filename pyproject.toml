@@ -23,7 +23,7 @@ dependencies = []
 test = [
     "pytest<9.0.3",
     "pytest-cov",
-    "mypy==1.19.1",
+    "mypy==2.5.0",
     "nox==2025.11.12",
 ]
 
